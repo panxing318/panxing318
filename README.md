@@ -104,12 +104,13 @@
 ## 04 / GITHUB TELEMETRY
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=panxing318&show_icons=true&theme=transparent&hide_border=true&title_color=64F4D2&text_color=8B949E&icon_color=39D5FF&ring_color=64F4D2&rank_icon=github" alt="MUYAN's GitHub statistics" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=panxing318&show_icons=true&theme=transparent&hide_border=true&title_color=64F4D2&text_color=8B949E&icon_color=39D5FF&ring_color=64F4D2&rank_icon=github&custom_title=Muyan%27s%20GitHub%20Stats" alt="MUYAN's GitHub statistics" />
   <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panxing318&layout=compact&theme=transparent&hide_border=true&title_color=64F4D2&text_color=8B949E&langs_count=8" alt="Most used languages" />
 
   <br /><br />
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=panxing318&theme=github_dark" alt="GitHub contribution activity graph" width="96%" />
+  <p><code>MUYAN // CONTRIBUTION_SIGNAL // LAST 12 MONTHS</code></p>
+  <img src="https://ghchart.rshah.org/64F4D2/panxing318" alt="Muyan's GitHub contribution chart" width="92%" />
 </div>
 
 <br />
