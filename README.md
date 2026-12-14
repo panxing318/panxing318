@@ -14,9 +14,26 @@
   </p>
 
   <p><strong>把模型变成系统，把数据变成信号，把想法变成产品。</strong></p>
+  <img src="assets/pixel-rain.svg" alt="Animated pixel data rain with binary and quantitative symbols" width="100%" />
 </div>
 
 <br />
+
+## 00 / ASCII_BOOT_SEQUENCE
+
+```text
+███╗   ███╗██╗   ██╗██╗   ██╗ █████╗ ███╗   ██╗
+████╗ ████║██║   ██║╚██╗ ██╔╝██╔══██╗████╗  ██║
+██╔████╔██║██║   ██║ ╚████╔╝ ███████║██╔██╗ ██║
+██║╚██╔╝██║██║   ██║  ╚██╔╝  ██╔══██║██║╚██╗██║
+██║ ╚═╝ ██║╚██████╔╝   ██║   ██║  ██║██║ ╚████║
+╚═╝     ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝
+
+┌─[ MUYAN@NEURAL-LAB ]─────────────────────────────────────────────────────────┐
+│ [OK] AI_CORE: ONLINE   [OK] DATA_STREAM: SYNCED   [..] ALPHA_SIGNAL: SCANNING │
+│ > load multimodal_engine && stream realtime_data && build financial_products │
+└───────────────────────────────────────────────────────────────────────────────┘
+```
 
 ## 01 / THE INTERSECTION
 
@@ -42,6 +59,10 @@
 
 > **Less demo. More system. Less noise. More signal.**<br>
 > I build at the intersection of intelligent models, useful data and real-world decisions.
+
+<div align="center">
+  <img src="assets/particle-field.svg" alt="Animated neural particle network with moving data packets and signal scanner" width="100%" />
+</div>
 
 ## 02 / SELECTED BUILDS
 
